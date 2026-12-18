@@ -255,6 +255,7 @@ craft-naming = { workspace = true, optional = true }
 craft-preview-policy = { workspace = true, optional = true }
 craft-font-features = { workspace = true, optional = true }
 craft-insv = { workspace = true, optional = true }
+craft-font-info = { workspace = true, optional = true }
 
 [features]
 ui = [
@@ -539,6 +540,7 @@ file-formats-svg = ["file-formats", "craft-file-formats/svg"]
 file-formats-xcf = ["file-formats", "craft-file-formats/xcf"]
 
 file-import = ["dep:craft-file-import"]
+file-import-heif = ["file-import", "craft-file-import/heif"]
 
 fill-blend = ["dep:craft-fill-blend"]
 
@@ -550,6 +552,8 @@ font-catalog = ["dep:craft-font-catalog"]
 font-catalog-system = ["font-catalog", "craft-font-catalog/system"]
 
 font-features = ["dep:craft-font-features"]
+
+font-info = ["dep:craft-font-info"]
 
 font-manager = ["dep:craft-font-manager"]
 
@@ -826,7 +830,6 @@ platform-browser = ["platform", "craft-platform/browser"]
 platform-clipboard = ["platform", "craft-platform/clipboard"]
 platform-clipboard-system = ["platform", "craft-platform/clipboard-system"]
 platform-diagnostics = ["platform", "craft-platform/diagnostics"]
-platform-pointer = ["platform", "craft-platform/pointer"]
 platform-screen = ["platform", "craft-platform/screen"]
 platform-testing = ["platform", "craft-platform/testing"]
 platform-trash = ["platform", "craft-platform/trash"]
